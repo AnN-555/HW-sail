@@ -1,0 +1,5 @@
+{"$$indexCreated":{"fieldName":"id","unique":true,"sparse":false}}
+{"text":"hello","createdAt":1764819932537,"updatedAt":1764819932537,"id":1,"_id":1}
+{"text":"hola","createdAt":1764819933904,"updatedAt":1764819933904,"id":2,"_id":2}
+{"$$deleted":true,"_id":1}
+{"text":"hey","createdAt":1764819932537,"updatedAt":1764820014571,"id":1,"_id":1}
